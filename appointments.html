@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointments - MediVault</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>MediVault</h2>
+    <ul>
+      <li><a href="index.html" tabindex="0">Dashboard</a></li>
+      <li><a href="patient_search.html" tabindex="0">Find Patient</a></li>
+      <li><a href="new_patient.html" tabindex="0">New Patient</a></li>
+      <li><a href="appointments.html" tabindex="0">Appointments</a></li>
+      <li><a href="admin.html" tabindex="0">Admin</a></li>
+    </ul>
+  </div>
+  <div class="main-content">
+    <header class="navbar">
+      <h1>MediVault Virtual</h1>
+    </header>
+    <main>
+      <section class="appointments-page">
+        <div class="appointments-header">
+          <h2>Appointments</h2>
+          <p>Manage and view all appointments</p>
+        </div>
+        <div class="appointments-table-container">
+          <table class="appointments-table">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Patient Name</th>
+                <th>Appointment Type</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="time-badge">10:30 AM</span></td>
+                <td>Maria Santiago</td>
+                <td>Follow-up consultation</td>
+                <td><span class="status-badge scheduled">Scheduled</span></td>
+                <td>
+                  <button class="action-btn-sm primary">Start</button>
+                  <button class="action-btn-sm secondary">Edit</button>
+                </td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">11:00 AM</span></td>
+                <td>Roberto Mendoza</td>
+                <td>Check-up</td>
+                <td><span class="status-badge scheduled">Scheduled</span></td>
+                <td>
+                  <button class="action-btn-sm primary">Start</button>
+                  <button class="action-btn-sm secondary">Edit</button>
+                </td>
+              </tr>
+              <tr>
+                <td><span class="time-badge">2:00 PM</span></td>
+                <td>Angela Lopez</td>
+                <td>Vaccination</td>
+                <td><span class="status-badge scheduled">Scheduled</span></td>
+                <td>
+                  <button class="action-btn-sm primary">Start</button>
+                  <button class="action-btn-sm secondary">Edit</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

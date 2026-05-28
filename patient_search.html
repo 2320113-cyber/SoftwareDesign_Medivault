@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Search - MediVault</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>MediVault</h2>
+    <ul>
+      <li><a href="index.html" tabindex="0">Dashboard</a></li>
+      <li><a href="patient_search.html" tabindex="0">Find Patient</a></li>
+      <li><a href="new_patient.html" tabindex="0">New Patient</a></li>
+      <li><a href="appointments.html" tabindex="0">Appointments</a></li>
+      <li><a href="admin.html" tabindex="0">Admin</a></li>
+    </ul>
+  </div>
+  <div class="main-content">
+    <header class="navbar">
+      <h1>MediVault Virtual</h1>
+    </header>
+    <main class="search-main">
+      <section class="search-unified">
+        <div class="search-container">
+          <h2>Find Patient</h2>
+          <p>Search for a patient by name or ID number</p>
+          <div class="search-bar-centered">
+            <input type="text" placeholder="Search patients by name or ID...">
+            <button class="search-btn">Search</button>
+          </div>
+        </div>
+        <h3 class="results-title">Search Results</h3>
+        <div class="results-list">
+          <div class="result-card">
+            <div class="patient-info">
+              <h3>Kyle Malabanan</h3>
+              <p class="patient-id">ID: P-0001</p>
+              <p class="patient-status">Status: Active</p>
+            </div>
+            <button class="view-btn">View Profile</button>
+          </div>
+          <div class="result-card">
+            <div class="patient-info">
+              <h3>Andrei Ocampo</h3>
+              <p class="patient-id">ID: P-0002</p>
+              <p class="patient-status">Status: Active</p>
+            </div>
+            <button class="view-btn">View Profile</button>
+          </div>
+          <div class="result-card">
+            <div class="patient-info">
+              <h3>Rhovi Dimayuga</h3>
+              <p class="patient-id">ID: P-0003</p>
+              <p class="patient-status">Status: Active</p>
+            </div>
+            <button class="view-btn">View Profile</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
